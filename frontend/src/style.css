@@ -1,0 +1,137 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --app-bg: #f5f7fb;
+  --layout-header-bg: #ffffff;
+  --layout-header-border: #e5e7eb;
+  --layout-sidebar-bg: #0b1a33;
+  --layout-sidebar-text: #cfd7e6;
+  --layout-sidebar-text-active: #ffffff;
+  --card-bg: #ffffff;
+  --card-border: #e5e7eb;
+  --card-divider: #e5e7eb;
+  --card-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+
+  --dash-chart-h: 320px;
+  --dash-card-kpi: linear-gradient(135deg, #ffffff, #f8fafc);
+  --dash-card-a: linear-gradient(135deg, #e0f2fe, #eff6ff);
+  --dash-card-b: linear-gradient(135deg, #ecfeff, #e0f2fe);
+  --dash-card-c: linear-gradient(135deg, #eef2ff, #ede9fe);
+  --dash-card-d: linear-gradient(135deg, #fef9c3, #ffedd5);
+  --dash-card-e: linear-gradient(135deg, #f1f5f9, #ffffff);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--app-bg);
+  transition: background 180ms ease;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+html[data-bg='default'] {
+  --app-bg: #f5f7fb;
+  --card-bg: #ffffff;
+}
+
+html[data-bg='peach'] {
+  --app-bg: linear-gradient(135deg, #fff3e9, #ffe3d2);
+  --card-bg: linear-gradient(135deg, rgba(255, 243, 233, 0.9), rgba(255, 224, 209, 0.9));
+}
+
+html[data-bg='eye'] {
+  --app-bg: linear-gradient(135deg, #f1f8e9, #e8f5e9);
+  --card-bg: linear-gradient(135deg, rgba(241, 248, 233, 0.9), rgba(232, 245, 233, 0.9));
+}
+
+html[data-theme='ocean'] {
+  --el-color-primary: #2563eb;
+  --layout-sidebar-bg: #0b1a33;
+  --layout-sidebar-text: #cfd7e6;
+  --layout-sidebar-text-active: #ffffff;
+  --dash-card-kpi: linear-gradient(135deg, #ffffff, #eff6ff);
+  --dash-card-a: linear-gradient(135deg, #dbeafe, #eff6ff);
+  --dash-card-b: linear-gradient(135deg, #cffafe, #e0f2fe);
+  --dash-card-c: linear-gradient(135deg, #e0e7ff, #f5f3ff);
+  --dash-card-d: linear-gradient(135deg, #fef3c7, #ffedd5);
+  --dash-card-e: linear-gradient(135deg, #f1f5f9, #ffffff);
+}
+
+html[data-theme='emerald'] {
+  --el-color-primary: #10b981;
+  --layout-sidebar-bg: #0b2b1f;
+  --layout-sidebar-text: #c7f9e9;
+  --layout-sidebar-text-active: #ffffff;
+  --dash-card-kpi: linear-gradient(135deg, #ffffff, #ecfdf5);
+  --dash-card-a: linear-gradient(135deg, #d1fae5, #ecfdf5);
+  --dash-card-b: linear-gradient(135deg, #dcfce7, #f0fdf4);
+  --dash-card-c: linear-gradient(135deg, #ccfbf1, #ecfeff);
+  --dash-card-d: linear-gradient(135deg, #fef3c7, #ffedd5);
+  --dash-card-e: linear-gradient(135deg, #f1f5f9, #ffffff);
+}
+
+html[data-theme='violet'] {
+  --el-color-primary: #7c3aed;
+  --layout-sidebar-bg: #1b1144;
+  --layout-sidebar-text: #e5ddff;
+  --layout-sidebar-text-active: #ffffff;
+  --dash-card-kpi: linear-gradient(135deg, #ffffff, #f5f3ff);
+  --dash-card-a: linear-gradient(135deg, #ede9fe, #f5f3ff);
+  --dash-card-b: linear-gradient(135deg, #e9d5ff, #f5f3ff);
+  --dash-card-c: linear-gradient(135deg, #e0e7ff, #ede9fe);
+  --dash-card-d: linear-gradient(135deg, #fef3c7, #ffedd5);
+  --dash-card-e: linear-gradient(135deg, #f1f5f9, #ffffff);
+}
+
+html[data-theme='rose'] {
+  --el-color-primary: #e11d48;
+  --layout-sidebar-bg: #3a0a1b;
+  --layout-sidebar-text: #ffd6e0;
+  --layout-sidebar-text-active: #ffffff;
+  --dash-card-kpi: linear-gradient(135deg, #ffffff, #fff1f2);
+  --dash-card-a: linear-gradient(135deg, #ffe4e6, #fff1f2);
+  --dash-card-b: linear-gradient(135deg, #ffd1dc, #ffe4e6);
+  --dash-card-c: linear-gradient(135deg, #fce7f3, #fff1f2);
+  --dash-card-d: linear-gradient(135deg, #fef3c7, #ffedd5);
+  --dash-card-e: linear-gradient(135deg, #f1f5f9, #ffffff);
+}
+
+html.dark {
+  --app-bg: linear-gradient(180deg, #0b1220, #0f172a);
+  --layout-header-bg: #111827;
+  --layout-header-border: #1f2937;
+  --card-bg: rgba(17, 24, 39, 0.82);
+  --card-border: #1f2937;
+  --card-divider: #1f2937;
+  --card-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  --dash-card-kpi: linear-gradient(135deg, rgba(15, 23, 42, 0.85), rgba(17, 24, 39, 0.85));
+  --dash-card-a: linear-gradient(135deg, rgba(2, 132, 199, 0.18), rgba(15, 23, 42, 0.85));
+  --dash-card-b: linear-gradient(135deg, rgba(6, 182, 212, 0.18), rgba(15, 23, 42, 0.85));
+  --dash-card-c: linear-gradient(135deg, rgba(124, 58, 237, 0.18), rgba(15, 23, 42, 0.85));
+  --dash-card-d: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(15, 23, 42, 0.85));
+  --dash-card-e: linear-gradient(135deg, rgba(148, 163, 184, 0.14), rgba(15, 23, 42, 0.85));
+}
+
+.el-card {
+  background: var(--card-bg);
+  border-color: var(--card-border);
+  box-shadow: var(--card-shadow);
+}
+
+.el-card__header {
+  border-bottom-color: var(--card-divider);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --dash-chart-h: 260px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --dash-chart-h: 360px;
+  }
+}
